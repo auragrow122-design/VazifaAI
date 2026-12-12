@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VazifaAI</string>
+    <string name="title_activity_main">VazifaAI</string>
+    <string name="package_name">com.vazifaai.app</string>
+    <string name="custom_url_scheme">com.vazifaai.app</string>
+</resources>
